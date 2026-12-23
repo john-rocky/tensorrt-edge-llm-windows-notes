@@ -30,9 +30,7 @@ number is the median of runs 2 and 3, and the spread is (largest âˆ’ smallest) Ã
 which marks a row over 5 % as `out`. The first-request row is over 5 %: its decode read 280.7 and 307.0 tok/s.
 Before each run the CPU read under 25 % and the GPU had no memory in use. A script ran these runs and the llama.cpp
 runs of the next section in one session, from 18:01 to 18:14 JST. Its record of each run (command line, start time,
-the readings before the run), the profiles, the answers and llama.cpp's logs are in `results/speed/runs/`. NVIDIA's
-permission covers the speed numbers, so the peak memory fields are removed from `llm_inference`'s profiles, and the
-end time and duration from its run records. The machine's
+the readings before the run), the profiles, the answers and llama.cpp's logs are in `results/speed/runs/`. The machine's
 readings at the start and the end of the session (`nvidia-smi -q`, the power plan) are in `results/speed/sitting_*.txt`,
 and the values behind both tables, run by run, in `results/speed/summary.json`.
 
